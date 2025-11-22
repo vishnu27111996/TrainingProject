@@ -1,4 +1,4 @@
-name: React CI Workflow
+name: Context Job Workflow
 
 on: issues
 
